@@ -40,10 +40,10 @@ A team-built construction equipment booking and site coordination platform. My c
 [Source code](https://github.com/RandellRonald/Slab) · [Live application](https://slab-topaz.vercel.app/)
 
 ### [SmartLand](https://github.com/RandellRonald/smartland) · Location intelligence
-Rule-based environmental risk and location assessment using FastAPI, Leaflet and public geographic datasets. Focused on traceable, explainable outputs.
+Rule-based location-assessment prototype using FastAPI and Leaflet. It uses explicitly labeled sample geospatial data and simulated infrastructure indicators; it is not a real-world safety assessment. [Regression tests and CI](https://github.com/RandellRonald/smartland/pull/1).
 
 ### [AutoBlueprint](https://github.com/RandellRonald/AutoBlueprint) · Backend-driven architecture
-Constraint-based residential layout generation with 2D and 3D representations, using Python, FastAPI and React.
+Constraint-based residential layout generation with Python, FastAPI and React. Includes a verified non-root Docker image, health checks, same-origin deployment and automated API, frontend and container smoke tests. [Deployment architecture and runbook](https://github.com/RandellRonald/AutoBlueprint#deployment-architecture) · [Passing CI](https://github.com/RandellRonald/AutoBlueprint/actions/runs/52917332596).
 
 ### [C Programs](https://github.com/RandellRonald/c-programs) · Linux systems programming
 Small systems-level projects including a shell, text adventure and epoll-based key-value server.
