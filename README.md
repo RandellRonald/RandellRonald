@@ -1,33 +1,111 @@
-# Randell Ronald
+<p align="center">
+  <img src="./assets/hero.svg" alt="Randell Ronald — Aspiring Cloud Engineer | Cloud Infrastructure, DevOps and Backend Systems" width="100%">
+</p>
 
-**Computer Science Engineering Student | Aspiring Cloud Engineer**
+<p align="center">
+  <a href="https://www.linkedin.com/in/randell-ronald-60492336b">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://portfolio-sand-theta-44.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="mailto:randellronald5@gmail.com">Email</a>
+</p>
 
-I'm interested in cloud infrastructure, DevOps and backend engineering. I build practical software systems with a focus on reliable APIs, clear architecture and maintainable code.
+## About me
 
-- **Focus:** Cloud computing, backend development and infrastructure automation
-- **Currently learning:** AWS fundamentals, Docker, CI/CD, networking and Linux administration
-- **Location:** Kerala, India
-- **Open to:** Entry-level cloud, DevOps and backend engineering opportunities
+I'm a Computer Science Engineering student in Kerala, India, pursuing **Cloud Engineering**. I build backend-driven systems, reliable APIs and practical applications. I'm interested in the infrastructure that makes software secure, repeatable and maintainable.
 
-## Featured projects
+- **Currently focused on:** AWS fundamentals, Linux administration, containerization, CI/CD and cloud networking.
+- **Open to:** Entry-level cloud infrastructure, DevOps and backend engineering opportunities.
+- **Engineering approach:** Clear architecture, tested changes, explainable logic and responsible handling of credentials.
 
-| Project | Overview | Technologies |
-| --- | --- | --- |
-| [SLAB](https://github.com/RandellRonald/Slab) | Team-built construction equipment booking platform; my work includes backend, pricing and matching. [Live demo](https://slab-topaz.vercel.app/) | Python, FastAPI, React, TypeScript, PostgreSQL |
-| [SmartLand](https://github.com/RandellRonald/smartland) | Rule-based location intelligence and environmental risk analysis. | Python, FastAPI, Leaflet |
-| [AutoBlueprint](https://github.com/RandellRonald/AutoBlueprint) | Constraint-based residential blueprint generation in 2D and 3D. | Python, FastAPI, React |
-| [C Programs](https://github.com/RandellRonald/c-programs) | Systems programming exercises, including a shell and an epoll-based key-value server. | C, Linux |
-| [Portfolio](https://github.com/RandellRonald/portfolio) | Personal engineering portfolio. [Live website](https://portfolio-sand-theta-44.vercel.app/) | React, Vite, Tailwind CSS |
+## Technical toolkit
 
-## Technical skills
+**Practical experience** — tools used in my projects and development workflow.
 
-- **Languages:** Python, JavaScript, TypeScript, C, HTML and CSS
-- **Backend and APIs:** FastAPI, REST APIs
-- **Databases:** PostgreSQL, MySQL, Firebase
-- **Frontend:** React, Tailwind CSS
-- **Engineering tools:** Git, GitHub, Linux (Ubuntu)
-- **Learning focus:** AWS, Docker, CI/CD and cloud infrastructure
+<p align="center">
+  <img src="./assets/technology.svg" alt="Python, FastAPI, TypeScript, JavaScript, React, PostgreSQL, MySQL, Firebase, Linux, Git, GitHub and Tailwind CSS" width="100%">
+</p>
+
+Python · FastAPI · REST APIs · C · JavaScript/TypeScript · React · PostgreSQL · MySQL · Firebase · Linux (Ubuntu) · Git/GitHub
+
+**Learning roadmap** — building practical skills, not claiming certifications or professional mastery.
+
+- **AWS & infrastructure:** IAM, EC2, VPC, S3, infrastructure automation.
+- **DevOps:** Docker, GitHub Actions, CI/CD fundamentals.
+- **Operations & cloud security:** Linux administration, networking, monitoring, least privilege and secret management.
+
+## Featured engineering projects
+
+### [SLAB](https://github.com/RandellRonald/Slab) · Full-stack platform
+A team-built construction equipment booking and site coordination platform. My contributions include backend, pricing and matching logic. The project has a FastAPI backend, React/TypeScript frontend, PostgreSQL integration and a GitHub Actions frontend deployment workflow.
+
+[Source code](https://github.com/RandellRonald/Slab) · [Live application](https://slab-topaz.vercel.app/)
+
+### [SmartLand](https://github.com/RandellRonald/smartland) · Location intelligence
+Rule-based environmental risk and location assessment using FastAPI, Leaflet and public geographic datasets. Focused on traceable, explainable outputs.
+
+### [AutoBlueprint](https://github.com/RandellRonald/AutoBlueprint) · Backend-driven architecture
+Constraint-based residential layout generation with 2D and 3D representations, using Python, FastAPI and React.
+
+### [C Programs](https://github.com/RandellRonald/c-programs) · Linux systems programming
+Small systems-level projects including a shell, text adventure and epoll-based key-value server.
+
+### [Personal Portfolio](https://github.com/RandellRonald/portfolio) · Engineering showcase
+React and Vite site presenting my projects and professional background. [Visit portfolio](https://portfolio-sand-theta-44.vercel.app/).
+
+**Team collaboration:** [AROVA login and API integration — merged PR](https://github.com/AISAT-CS-DAWGS/Arova/pull/2).
+
+## GitHub activity
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=RandellRonald&amp;show_icons=true&amp;theme=dark_github">
+  <img src="https://github-stats-extended.vercel.app/api?username=RandellRonald&amp;show_icons=true&amp;theme=light_github" alt="Live GitHub activity statistics for Randell Ronald" width="440">
+</picture>
+<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=RandellRonald&amp;theme=dark">
+  <img src="https://streak-stats.demolab.com/?user=RandellRonald&amp;theme=default&amp;disable_animations=true" alt="Contribution total, current streak and longest streak" width="440">
+</picture>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=RandellRonald&amp;theme=github-dark&amp;hide_border=true">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=RandellRonald&amp;theme=github-light&amp;hide_border=true" alt="Recent public GitHub contribution activity graph" width="100%">
+</picture>
+
+### Contribution visualization
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg">
+  <img src="./assets/snake-light.svg" alt="Animated snake visualization of my public GitHub contributions" width="100%">
+</picture>
+
+<details>
+<summary>Languages and third-party activity trophies</summary>
+
+**Public repository code composition** (byte counts can include dependencies and do not measure proficiency).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=RandellRonald&amp;layout=compact&amp;langs_count=6&amp;theme=dark_github">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=RandellRonald&amp;layout=compact&amp;langs_count=6&amp;theme=light_github&amp;disable_animations=true" alt="Public repository code composition by language" width="440">
+</picture>
+
+**Activity trophies** are third-party statistics, not official GitHub Achievements. Official achievements are shown directly on my GitHub profile.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://trophy.ryglcloud.net/?username=RandellRonald&amp;column=2&amp;theme=onedark&amp;no-frame=true&amp;title=MultiLanguage,Commits,Repositories,PullRequest">
+  <img src="https://trophy.ryglcloud.net/?username=RandellRonald&amp;column=2&amp;theme=flat&amp;no-frame=true&amp;title=MultiLanguage,Commits,Repositories,PullRequest" alt="Third-party repository, commit, language and pull request trophies" width="440">
+</picture>
+
+</details>
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/randell-ronald-60492336b) · [Portfolio](https://portfolio-sand-theta-44.vercel.app/) · [Email](mailto:randellronald5@gmail.com)
+**LinkedIn:** [Randell Ronald](https://www.linkedin.com/in/randell-ronald-60492336b)  
+**Portfolio:** [portfolio website](https://portfolio-sand-theta-44.vercel.app/)  
+**Email:** [randellronald5@gmail.com](mailto:randellronald5@gmail.com)
+
+<p align="center">
+  <img src="./assets/footer.svg" alt="Build reliably. Learn continuously." width="100%">
+</p>
+
+<sub>Contribution animation refreshed weekly with GitHub Actions. Public statistics and activity visualizations are provided by third-party open-source tools; icons are from <a href="https://simpleicons.org/">Simple Icons</a>.</sub>
