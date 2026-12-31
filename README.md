@@ -45,6 +45,8 @@ Rule-based location-assessment prototype using FastAPI and Leaflet. It uses expl
 ### [AutoBlueprint](https://github.com/RandellRonald/AutoBlueprint) · Backend-driven architecture
 Constraint-based residential layout generation with Python, FastAPI and React. Includes a verified non-root Docker image, health checks, same-origin deployment and automated API, frontend and container smoke tests. [Deployment architecture and runbook](https://github.com/RandellRonald/AutoBlueprint#deployment-architecture) · [Passing CI](https://github.com/RandellRonald/AutoBlueprint/actions/runs/52917332596).
 
+**AWS infrastructure lab:** Terraform for EC2, VPC, IAM, private ECR, Systems Manager and CloudWatch, with a protected opt-in GitHub Actions deployment and rollback procedure. Infrastructure configuration and mocked deployment tests pass in CI; no AWS resources have been provisioned. [Architecture, cost and teardown runbook](https://github.com/RandellRonald/AutoBlueprint/blob/main/docs/aws-demo.md) · [Infrastructure validation CI](https://github.com/RandellRonald/AutoBlueprint/actions/runs/52920168952).
+
 ### [C Programs](https://github.com/RandellRonald/c-programs) · Linux systems programming
 Small systems-level projects including a shell, text adventure and epoll-based key-value server.
 
