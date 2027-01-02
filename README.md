@@ -32,12 +32,14 @@ Python · FastAPI · REST APIs · C · JavaScript/TypeScript · React · Postgre
 - **DevOps:** Docker, GitHub Actions, CI/CD fundamentals.
 - **Operations & cloud security:** Linux administration, networking, monitoring, least privilege and secret management.
 
+**Current learning portfolio:** [30 Days of Cloud Engineering](https://github.com/RandellRonald/30-days-of-cloud-engineering) — January 2027, in progress. AI-assisted reference labs, automated tests and [independent practice tracker](https://github.com/RandellRonald/30-days-of-cloud-engineering/blob/main/PROGRESS.md) distinguish verified reference code from personal learning. [Repository quality CI](https://github.com/RandellRonald/30-days-of-cloud-engineering/actions/workflows/quality.yml).
+
 ## Featured engineering projects
 
 ### [SLAB](https://github.com/RandellRonald/Slab) · Full-stack platform
 A team-built construction equipment booking and site coordination platform. My contributions include backend, pricing and matching logic. The project has a FastAPI backend, React/TypeScript frontend, PostgreSQL integration and a GitHub Actions frontend deployment workflow.
 
-[Source code](https://github.com/RandellRonald/Slab) · [Live application](https://slab-topaz.vercel.app/)
+[Source code](https://github.com/RandellRonald/Slab) · [Merged verification CI](https://github.com/RandellRonald/Slab/pull/1) · [Successful frontend deployment run](https://github.com/RandellRonald/Slab/actions/runs/53091375059) · [Live application](https://slab-topaz.vercel.app/)
 
 ### [SmartLand](https://github.com/RandellRonald/smartland) · Location intelligence
 Rule-based location-assessment prototype using FastAPI and Leaflet. It uses explicitly labeled sample geospatial data and simulated infrastructure indicators; it is not a real-world safety assessment. [Regression tests and CI](https://github.com/RandellRonald/smartland/pull/1).
