@@ -37,7 +37,7 @@ Python · FastAPI · REST APIs · C · JavaScript/TypeScript · React · Postgre
 ## Featured engineering projects
 
 ### [SLAB](https://github.com/RandellRonald/Slab) · Full-stack platform
-A team-built construction equipment booking and site coordination platform. My contributions include backend, pricing and matching logic. The project has a FastAPI backend, React/TypeScript frontend, PostgreSQL integration and a GitHub Actions frontend deployment workflow.
+A team-built construction equipment booking and site coordination platform. My credited contributions include full-stack development, frontend UI/UX, tracking, map integration and deployment; backend architecture, pricing and matching are credited to a teammate. The project has a FastAPI backend, React/TypeScript frontend, PostgreSQL integration and a GitHub Actions frontend deployment workflow.
 
 [Source code](https://github.com/RandellRonald/Slab) · [Merged verification CI](https://github.com/RandellRonald/Slab/pull/1) · [Successful frontend deployment run](https://github.com/RandellRonald/Slab/actions/runs/53091375059) · [Live application](https://slab-topaz.vercel.app/)
 
